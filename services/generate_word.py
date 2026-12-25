@@ -2,7 +2,7 @@
 from datetime import date, timedelta
 from os.path import join
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from settings import get_settings  # noqa
 
